@@ -1,16 +1,22 @@
-## Hi there 👋
-
 <!--
-**BerlaLabs/BerlaLabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Berla Labs GitHub profile README, for the BerlaLabs/BerlaLabs repo.
 
-Here are some ideas to get you started:
+Commit this file together with banner.png (required — the image below
+uses a relative path and will break if the banner is not in the repo).
+Optional: also commit banner@2x.png.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Do not publish until Jose approves.
 -->
+
+![Berla Labs — Imagine. Build. Create.](banner.png)
+
+**Imagine. Build. Create.** · *Imagina. Construye. Crea.*
+
+Berla Labs makes playful, thoughtful things in code, 3D design, and digital products — for English- and Spanish-speaking audiences.
+
+- Vibe coding and app development
+- 3D printing and design of home accent pieces
+- Consulting
+- Digital products
+
+[X @BerlaLabs](https://x.com/BerlaLabs) · berlalabs.com (coming soon)
